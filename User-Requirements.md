@@ -15,9 +15,9 @@ This page describes **user-level requirements** for the LAN Party management sys
 ### Organizer Requirements
 | **ID** | **User Role** | **Requirement Description** |
 |:-------|:--------------|:-----------------------------|
-| UR-01   | Organizer | The system must allow the organizer to create and configure tournaments with rules and game types. |
-| UR-02   | Organizer | The system must allow the organizer to approve or reject team registrations. |
-| UR-03   | Organizer | The system must allow the organizer to manage match schedules and assign referees. |
+| UR-01    | Organizer | The system must allow the organizer to create and configure tournaments with rules and game types. |
+| UR-02    | Organizer | The system must allow the organizer to approve or reject team registrations. |
+| UR-03    | Organizer | The system must allow the organizer to manage match schedules and assign referees. |
 
 ### Team Leader Requirements
 | **ID** | **User Role** | **Requirement Description** |
