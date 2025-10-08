@@ -27,6 +27,7 @@ Lists all **quality, security, performance, and legal constraints** that the sys
 
 ### 📄 Author & Notes
 **Project:** LAN Party Management System  
-**Prepared by:** Osman Melih 
+**Prepared by:** Osman Melih
+
 **Course:** Software Development and Methodologies  
 **Instructor:** Pedro Salgueiro 
