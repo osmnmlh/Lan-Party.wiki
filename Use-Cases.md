@@ -1,4 +1,4 @@
-# Use Cases (LAN Party Management System)
+![alt](url)# Use Cases (LAN Party Management System)
 
 ## 1. Purpose
 This page identifies the **actors**, **use cases**, and **behavioral flows** that describe how users interact with the LAN Party Management System.  
@@ -102,7 +102,9 @@ All use cases are derived from the **User Requirements (UR)** and **System Requi
 ## 6. Use Case Diagram
 Below is the UML Use Case Diagram exported from **Visual Paradigm**:
 
-![Use Case Diagram](use-cases_v1.png)
+
+<img width="675" height="637" alt="use-cases_v1" src="https://github.com/user-attachments/assets/cf509cfc-a324-445d-8b2b-be45ce59690f" />
+png)
 
 **Actors:** Admin, Organizer, Referee, Team Leader, Player, Spectator, Payment Gateway  
 **Includes:** Authenticate User, Validate Inputs, Send Notification, Process Payment  
